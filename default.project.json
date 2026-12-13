@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rojo-rbx/rojo/master/schema/default.project.json",
+  "name": "Lava Rush",
+  "tree": {
+    "ServerScriptService": { "$path": "src/ServerScriptService" },
+    "StarterGui": { "$path": "src/StarterGui" },
+    "ReplicatedStorage": { "$path": "src/ReplicatedStorage" },
+    "StarterPlayer": {
+      "StarterPlayerScripts": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+    },
+    "Workspace": { "$path": "src/Workspace" }
+  }
+}
